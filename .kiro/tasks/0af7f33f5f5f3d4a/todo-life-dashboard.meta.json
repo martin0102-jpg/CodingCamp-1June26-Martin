@@ -1,0 +1,399 @@
+{
+  "tasks": {
+    "1. Scaffold project structure and HTML shell": {
+      "createdAt": 1780590599427,
+      "updatedAt": 1780590718741,
+      "taskId": "1. Scaffold project structure and HTML shell",
+      "specUri": "file:///c%3A/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [
+        {
+          "chatSessionId": "2419f3a0-a54b-4d21-89b7-c364d28bfdeb",
+          "executionId": "e23ca441-5a5e-4109-8618-91c5669371de",
+          "timestamp": 1780590599426
+        }
+      ],
+      "executionStatus": "succeed"
+    },
+    "2. Implement storage helpers and constants": {
+      "createdAt": 1780590761057,
+      "updatedAt": 1780590866771,
+      "taskId": "2. Implement storage helpers and constants",
+      "specUri": "file:///c%3A/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [
+        {
+          "chatSessionId": "5df7b1cc-73e0-40af-9d60-0beb156a91d2",
+          "executionId": "2286e3f4-0b98-43a1-a403-c2155d30c426",
+          "timestamp": 1780590761056
+        },
+        {
+          "chatSessionId": "df9d97bf-b6c6-43e6-b3e8-f35d80246b00",
+          "executionId": "190092fa-6479-4fdb-8bfc-0f6382dce45d",
+          "timestamp": 1780590763407
+        }
+      ],
+      "executionStatus": "succeed"
+    },
+    "2.1 Implement `saveToStorage` and `loadFromStorage` in `js/app.js`": {
+      "createdAt": 1780590762984,
+      "updatedAt": 1780590923329,
+      "taskId": "2.1 Implement `saveToStorage` and `loadFromStorage` in `js/app.js`",
+      "specUri": "file:///c%3A/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [
+        {
+          "chatSessionId": "24dc4ee9-4697-43ee-9d4d-6a53ae7fd3b1",
+          "executionId": "88fb55e9-f455-4cd1-ba22-826761bd50f1",
+          "timestamp": 1780590762983
+        },
+        {
+          "chatSessionId": "df9d97bf-b6c6-43e6-b3e8-f35d80246b00",
+          "executionId": "190092fa-6479-4fdb-8bfc-0f6382dce45d",
+          "timestamp": 1780590771414
+        },
+        {
+          "chatSessionId": "5e8c9475-864a-4d96-bbea-b7ffbc34f8c5",
+          "executionId": "a0d1a125-e764-404b-9c48-3eb046257ebe",
+          "timestamp": 1780590907769
+        }
+      ],
+      "executionStatus": "succeed"
+    },
+    "2.2 Write property test for storage round-trip (Properties 13 and 18)": {
+      "createdAt": 1780590766470,
+      "updatedAt": 1780591058306,
+      "taskId": "2.2 Write property test for storage round-trip (Properties 13 and 18)",
+      "specUri": "file:///c%3A/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [
+        {
+          "chatSessionId": "cd6e695b-39b8-44e0-91c3-4866e5f74946",
+          "executionId": "c222edfb-56e9-4c6c-8cab-53c9a20d9b5a",
+          "timestamp": 1780590766470
+        },
+        {
+          "chatSessionId": "3f6dcfc0-3d5d-4235-8c5a-807f3954f598",
+          "executionId": "ff03ea52-7183-4c88-961e-23ab18116b82",
+          "timestamp": 1780590968561
+        },
+        {
+          "chatSessionId": "bfc7041c-a2c2-41c1-ae0f-03bcdf02b94a",
+          "executionId": "745ef91d-87c1-4699-b08d-50a6333b3891",
+          "timestamp": 1780591015071
+        },
+        {
+          "chatSessionId": "3f6dcfc0-3d5d-4235-8c5a-807f3954f598",
+          "executionId": "a153d87b-3534-4adf-9440-142ec733a3c5",
+          "timestamp": 1780591021022
+        }
+      ],
+      "pbtTestStatus": {
+        "status": "passed",
+        "lastRunTimestamp": 1780591021063
+      }
+    },
+    "3. Implement validation utilities": {
+      "createdAt": 1780591018293,
+      "updatedAt": 1780591018307,
+      "taskId": "3. Implement validation utilities",
+      "specUri": "file:///c%3A/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [
+        {
+          "chatSessionId": "45e8ce74-daf3-4de6-824f-ef85fd71847b",
+          "executionId": "a77fb05e-b315-402c-aee3-12721cc5fd1d",
+          "timestamp": 1780591018293
+        }
+      ],
+      "executionStatus": "aborted"
+    },
+    "3.1 Implement `isValidUrl`, `isNonEmpty`, and `trimmed` pure helper functions in `js/app.js`": {
+      "createdAt": 1780591019903,
+      "updatedAt": 1780591019917,
+      "taskId": "3.1 Implement `isValidUrl`, `isNonEmpty`, and `trimmed` pure helper functions in `js/app.js`",
+      "specUri": "file:///c%3A/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [
+        {
+          "chatSessionId": "9f470d8b-5322-465f-8d37-9cf322c9e5d2",
+          "executionId": "bbbca8f2-e736-4aca-be6e-03df22b97261",
+          "timestamp": 1780591019903
+        }
+      ],
+      "executionStatus": "aborted"
+    },
+    "3.2 Write property test for URL validator (Property 14)": {
+      "createdAt": 1780591455457,
+      "updatedAt": 1780591580943,
+      "taskId": "3.2 Write property test for URL validator (Property 14)",
+      "specUri": "file:///c%3A/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [
+        {
+          "chatSessionId": "98eaeb55-f16e-427c-80d8-b03e43051aea",
+          "executionId": "456067bf-8cda-478f-a542-3dfbd3ee1f03",
+          "timestamp": 1780591455456
+        },
+        {
+          "chatSessionId": "2daaba7b-03a1-46aa-bad3-7be80aa0ec04",
+          "executionId": "40ffb878-f613-4084-a1d2-7c9e2dfa33f6",
+          "timestamp": 1780591580929
+        }
+      ],
+      "executionStatus": "aborted"
+    },
+    "4. Implement Greeting Panel": {
+      "createdAt": 1780591097848,
+      "updatedAt": 1780591097858,
+      "taskId": "4. Implement Greeting Panel",
+      "specUri": "file:///c%3A/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [
+        {
+          "chatSessionId": "8a7d088f-ab21-4d45-903f-e3063b95406a",
+          "executionId": "5053f4a4-13d0-4324-a819-d1a8804f01b4",
+          "timestamp": 1780591097847
+        }
+      ],
+      "executionStatus": "aborted"
+    },
+    "4.1 Implement `formatTime`, `formatDate`, `getGreetingMessage`, `updateGreeting`, and `initGreeting`": {
+      "createdAt": 1780591105169,
+      "updatedAt": 1780591105177,
+      "taskId": "4.1 Implement `formatTime`, `formatDate`, `getGreetingMessage`, `updateGreeting`, and `initGreeting`",
+      "specUri": "file:///c%3A/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [
+        {
+          "chatSessionId": "8a7d088f-ab21-4d45-903f-e3063b95406a",
+          "executionId": "5053f4a4-13d0-4324-a819-d1a8804f01b4",
+          "timestamp": 1780591105168
+        }
+      ],
+      "executionStatus": "aborted"
+    },
+    "4.2 Write property test for greeting message correctness (Property 1)": {
+      "taskId": "4.2 Write property test for greeting message correctness (Property 1)",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "4.3 Write property test for time formatting (Property 2)": {
+      "taskId": "4.3 Write property test for time formatting (Property 2)",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "4.4 Write property test for date formatting (Property 3)": {
+      "taskId": "4.4 Write property test for date formatting (Property 3)",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "5. Implement Focus Timer": {
+      "taskId": "5. Implement Focus Timer",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "5.1 Implement timer state, `formatTimerDisplay`, `renderTimerDisplay`, and `setTimerButtonState`": {
+      "taskId": "5.1 Implement timer state, `formatTimerDisplay`, `renderTimerDisplay`, and `setTimerButtonState`",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "5.2 Write property test for timer display formatting (Property 4)": {
+      "taskId": "5.2 Write property test for timer display formatting (Property 4)",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "5.3 Write property test for timer button state (Property 5)": {
+      "taskId": "5.3 Write property test for timer button state (Property 5)",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "5.4 Implement `initTimer`, `startTimer`, `stopTimer`, `resetTimer`, `tickTimer`, and `onTimerFinished`": {
+      "taskId": "5.4 Implement `initTimer`, `startTimer`, `stopTimer`, `resetTimer`, `tickTimer`, and `onTimerFinished`",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "6. Checkpoint — Greeting Panel and Focus Timer": {
+      "taskId": "6. Checkpoint — Greeting Panel and Focus Timer",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "7. Implement To-Do List core": {
+      "taskId": "7. Implement To-Do List core",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "7.1 Implement `addTask`, `deleteTask`, `toggleTask`, and task state": {
+      "taskId": "7.1 Implement `addTask`, `deleteTask`, `toggleTask`, and task state",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "7.2 Write property test for task addition (Property 6)": {
+      "taskId": "7.2 Write property test for task addition (Property 6)",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "7.3 Write property test for whitespace task rejection (Property 7)": {
+      "taskId": "7.3 Write property test for whitespace task rejection (Property 7)",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "7.4 Write property test for toggle round-trip (Property 11)": {
+      "taskId": "7.4 Write property test for toggle round-trip (Property 11)",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "7.5 Write property test for task deletion (Property 12)": {
+      "taskId": "7.5 Write property test for task deletion (Property 12)",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "8. Implement To-Do List edit and render": {
+      "taskId": "8. Implement To-Do List edit and render",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "8.1 Implement `loadTasks`, `saveTasks`, and `renderTasks`": {
+      "taskId": "8.1 Implement `loadTasks`, `saveTasks`, and `renderTasks`",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "8.2 Write property test for task render completeness (Property 8)": {
+      "taskId": "8.2 Write property test for task render completeness (Property 8)",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "8.3 Implement `startEdit`, `confirmEdit`, and `cancelEdit`": {
+      "taskId": "8.3 Implement `startEdit`, `confirmEdit`, and `cancelEdit`",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "8.4 Write property test for edit confirmation (Property 9)": {
+      "taskId": "8.4 Write property test for edit confirmation (Property 9)",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "8.5 Write property test for whitespace edit rejection (Property 10)": {
+      "taskId": "8.5 Write property test for whitespace edit rejection (Property 10)",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "9. Checkpoint — To-Do List": {
+      "taskId": "9. Checkpoint — To-Do List",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "10. Implement Quick Links": {
+      "taskId": "10. Implement Quick Links",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "10.1 Implement `addLink`, `deleteLink`, and link state": {
+      "taskId": "10.1 Implement `addLink`, `deleteLink`, and link state",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "10.2 Write property test for valid link addition (Property 15)": {
+      "taskId": "10.2 Write property test for valid link addition (Property 15)",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "10.3 Write property test for invalid link rejection (Property 16)": {
+      "taskId": "10.3 Write property test for invalid link rejection (Property 16)",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "10.4 Write property test for link deletion (Property 17)": {
+      "taskId": "10.4 Write property test for link deletion (Property 17)",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "10.5 Implement `loadLinks`, `saveLinks`, and `renderLinks`": {
+      "taskId": "10.5 Implement `loadLinks`, `saveLinks`, and `renderLinks`",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "11. Implement event wiring in `DOMContentLoaded`": {
+      "taskId": "11. Implement event wiring in `DOMContentLoaded`",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "11.1 Wire all event listeners and bootstrap all panels": {
+      "taskId": "11.1 Wire all event listeners and bootstrap all panels",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "12. Implement CSS layout and visual design": {
+      "taskId": "12. Implement CSS layout and visual design",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "12.1 Write all styles in `css/style.css`": {
+      "taskId": "12.1 Write all styles in `css/style.css`",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    },
+    "13. Final checkpoint — full integration": {
+      "taskId": "13. Final checkpoint — full integration",
+      "specUri": "file:///c:/Users/nurhi/OneDrive/Documents/CodingCamp-1June26-Martin/.kiro/specs/todo-life-dashboard/tasks.md",
+      "executionHistory": [],
+      "createdAt": 1780590576568,
+      "updatedAt": 1780590576568
+    }
+  }
+}

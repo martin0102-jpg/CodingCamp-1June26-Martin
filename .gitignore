@@ -1,0 +1,9 @@
+# Kiro IDE internal data — do not push
+.kiro/extensions/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
