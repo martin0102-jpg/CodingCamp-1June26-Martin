@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do List Life Dashboard — Test Runner</title>
+  <style>
+    body { font-family: monospace; padding: 1rem; background: #1e1e1e; color: #d4d4d4; }
+    h1 { color: #9cdcfe; }
+    .pass { color: #4ec9b0; }
+    .fail { color: #f44747; }
+    .suite { margin: 1rem 0; padding: 0.5rem; border-left: 3px solid #569cd6; }
+    pre { white-space: pre-wrap; word-break: break-all; }
+    #summary { font-size: 1.2rem; margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Dashboard Test Runner</h1>
+  <div id="results"></div>
+  <div id="summary"></div>
+
+  <!-- fast-check — property-based testing library (no build step required) -->
+  <script src="https://cdn.jsdelivr.net/npm/fast-check/lib/bundle/fast-check.min.js"></script>
+
+  <!-- Application under test — loaded so pure functions are available -->
+  <script src="../js/app.js"></script>
+
+  <!-- Test utilities -->
+  <script>
+    'use strict';
+
+    const results = document.getElementById('results');
+    const summaryEl = document.getElementById('summary');
+
+    let passed = 0;
+    let failed = 0;
+
+    /**
+     * Run a single named test and display the result.
+     * @param {string} name - Display name for the test
+     * @param {Function} fn - Test body; throw to fail
+     */
+    function test(name, fn) {
+      const div = document.createElement('div');
+      div.classList.add('suite');
+      try {
+        fn();
+        passed++;
+        div.innerHTML = `<span class="pass">✔ PASS</span> ${name}`;
+      } catch (err) {
+        failed++;
+        div.innerHTML = `<span class="fail">✘ FAIL</span> ${name}<pre>${err}</pre>`;
+      }
+      results.appendChild(div);
+    }
+
+    /**
+     * Run a fast-check property and display the result.
+     * @param {string} name - Display name for the property
+     * @param {...*} args - Arbitraries + property function, forwarded to fc.assert(fc.property(...))
+     */
+    function property(name, ...args) {
+      test(name, () => fc.assert(fc.property(...args), { numRuns: 100 }));
+    }
+
+    /**
+     * Simple assertion helpers
+     */
+    function assert(condition, message) {
+      if (!condition) throw new Error(message || 'Assertion failed');
+    }
+
+    function assertEqual(actual, expected, message) {
+      if (actual !== expected) {
+        throw new Error(message || `Expected ${JSON.stringify(expected)}, got ${JSON.stringify(actual)}`);
+      }
+    }
+
+    // ─── Tests will be added in subsequent tasks ───────────────────────────────
+    // Import or inline test modules here as each feature is implemented.
+    // Example (uncomment when app.js exports functions):
+    //
+    // property(
+    //   'Property 1: getGreetingMessage returns correct greeting for any hour [0..23]',
+    //   fc.integer({ min: 0, max: 23 }),
+    //   (hour) => {
+    //     const msg = getGreetingMessage(hour);
+    //     const valid = ['Good Morning', 'Good Afternoon', 'Good Evening', 'Good Night'];
+    //     assert(valid.includes(msg), `Unexpected greeting "${msg}" for hour ${hour}`);
+    //   }
+    // );
+
+    // ─── Summary ───────────────────────────────────────────────────────────────
+    summaryEl.innerHTML = `
+      <span class="${failed === 0 ? 'pass' : 'fail'}">
+        Results: ${passed} passed, ${failed} failed
+      </span>
+    `;
+  </script>
+</body>
+</html>
